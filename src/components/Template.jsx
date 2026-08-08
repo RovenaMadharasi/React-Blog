@@ -1,7 +1,7 @@
 import { Outlet } from "react-router-dom";
 
 import TopBar from "./TopBar";
-import Navbar from "./Navbar";
+import Navbar from "./NavBar";
 import Footer from "./Footer";
 
 function Template() {
